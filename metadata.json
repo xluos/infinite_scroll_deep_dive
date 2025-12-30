@@ -1,0 +1,5 @@
+{
+  "name": "Infinite Scroll Deep Dive",
+  "description": "Interactive animated demonstration of the infinite scrolling pattern, visualizing the viewport, content, and intersection observer logic.",
+  "requestFramePermissions": []
+}
